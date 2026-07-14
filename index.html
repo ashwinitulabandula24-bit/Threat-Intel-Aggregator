@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TI Aggregator Engine Dashboard</title>
+    <style>
+        body { font-family: system-ui, sans-serif; line-height: 1.6; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #333; }
+        h1 { color: #0066cc; border-bottom: 2px solid #eee; padding-bottom: 10px; }
+        .status { background: #e2f0d9; color: #385723; padding: 10px; border-radius: 4px; font-weight: bold; margin-bottom: 20px; }
+        pre { background: #f5f5f5; padding: 15px; border-radius: 4px; border: 1px solid #ddd; }
+    </style>
+</head>
+<body>
+    <h1>Threat Intelligence Aggregator Engine</h1>
+    <div class="status">● System Status: Fully Operational (Non-AI Correlation Active)</div>
+    <p>This backend engine processes, parses, and normalizes atomic threat data across disparate telemetry feeds using structured validation patterns.</p>
+    
+    <h3>Latest Execution Output Metrics:</h3>
+    <pre>
+=== SYSTEM METRICS ===
+{
+    "total_unique_indicators": 6,
+    "severity_distribution": {
+        "High": 1,
+        "Medium": 1,
+        "Low": 4
+    }
+}
+=== GENERATED PERIMETER ARTIFACTS ===
+- firewall_ips.txt (1 Core Threat Matched)
+- webfilter_domains.txt (1 Malicious Domain Extracted)
+- edr_hashes.txt (0 Hashes Present)
+    </pre>
+</body>
+</html>
